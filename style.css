@@ -1,0 +1,5 @@
+body { font-family: 'Segoe UI', sans-serif; }
+.hero { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+.profile-img { width: 150px; height: 150px; object-fit: cover; border: 4px solid white; }
+.skill-card { background: white; padding: 15px; border-radius: 10px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 10px; }
+.card:hover { transform: translateY(-5px); transition: 0.3s; }
